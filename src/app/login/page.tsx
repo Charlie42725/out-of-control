@@ -112,11 +112,13 @@ export default function LoginPage() {
           <div className="relative group">
             <div className="absolute -inset-2 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full blur opacity-25 group-hover:opacity-40 transition duration-300"></div>
             <div className="relative bg-white dark:bg-gray-800 rounded-full p-4 shadow-xl ring-1 ring-gray-200 dark:ring-gray-700 transition-all group-hover:scale-105">
-              <img
-                src="/logo.jpg"
-                alt="Logo"
-                className="w-20 h-20 sm:w-24 sm:h-24 object-contain dark:invert transition-all"
-              />
+              <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden">
+                <img
+                  src="/logo.jpg"
+                  alt="Logo"
+                  className="w-full h-full object-cover dark:invert transition-all"
+                />
+              </div>
             </div>
           </div>
         </div>

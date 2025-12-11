@@ -67,11 +67,11 @@ export default function SplashScreen({ onFinish }: SplashScreenProps) {
 
             {/* Logo 本體 - 移動端縮小 */}
             <div className="relative bg-white rounded-full p-4 sm:p-8 shadow-2xl ring-2 sm:ring-4 ring-indigo-500/50">
-              <div className="w-24 h-24 sm:w-40 sm:h-40 flex items-center justify-center">
+              <div className="w-24 h-24 sm:w-40 sm:h-40 flex items-center justify-center rounded-full overflow-hidden">
                 <img
                   src="/logo.jpg"
                   alt="Logo"
-                  className="w-20 h-20 sm:w-36 sm:h-36 object-contain animate-pulse-slow"
+                  className="w-full h-full object-cover animate-pulse-slow"
                 />
               </div>
             </div>

@@ -38,11 +38,13 @@ export default function HomePage() {
         <div className="relative mb-8">
           <div className="absolute inset-0 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full blur-xl opacity-20 animate-pulse"></div>
           <div className="relative bg-white dark:bg-gray-800 rounded-full p-6 shadow-2xl mx-auto w-32 h-32 flex items-center justify-center">
-            <img
-              src="/logo.jpg"
-              alt="Logo"
-              className="w-20 h-20 object-contain dark:invert animate-pulse"
-            />
+            <div className="w-20 h-20 rounded-full overflow-hidden">
+              <img
+                src="/logo.jpg"
+                alt="Logo"
+                className="w-full h-full object-cover dark:invert animate-pulse"
+              />
+            </div>
           </div>
         </div>
 
