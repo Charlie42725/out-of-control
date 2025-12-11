@@ -66,7 +66,10 @@ export async function POST(request: Request) {
     if (expensesResult.error) throw expensesResult.error;
     if (productsResult.error) throw productsResult.error;
     if (stockInResult.error) throw stockInResult.error;
-    if (categoriesResult.error) throw categoriesResult.error;
+    // 如果 product_categories 表不存在，不要拋出錯誤，只記錄警告
+    if (categoriesResult.error) {
+      console.warn('product_categories table not found, skipping category analysis:', categoriesResult.error.message);
+    }
 
     const sales = salesResult.data || [];
     const expenses = expensesResult.data || [];
@@ -226,7 +229,7 @@ ${JSON.stringify(financialSummary, null, 2)}
     let aiAnalysis = '';
 
     try {
-      const aiResponse = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${geminiApiKey}`, {
+      const aiResponse = await fetch(`https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent?key=${geminiApiKey}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

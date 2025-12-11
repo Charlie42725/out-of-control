@@ -28,7 +28,8 @@
       "Bash(taskkill:*)",
       "Bash(ls:*)",
       "Bash(lsof:*)",
-      "Bash(dir:*)"
+      "Bash(dir:*)",
+      "Bash(del:*)"
     ],
     "deny": [],
     "ask": []
