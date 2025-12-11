@@ -48,7 +48,7 @@ export interface Database {
         Row: {
           id: number
           date: string
-          order_type: '進貨' | '預購'
+          order_type: '進貨'
           category_id: number | null
           product_name: string
           color: string | null
@@ -65,7 +65,7 @@ export interface Database {
         Insert: {
           id?: number
           date?: string
-          order_type: '進貨' | '預購'
+          order_type: '進貨'
           category_id?: number | null
           product_name: string
           color?: string | null
@@ -82,7 +82,7 @@ export interface Database {
         Update: {
           id?: number
           date?: string
-          order_type?: '進貨' | '預購'
+          order_type?: '進貨'
           category_id?: number | null
           product_name?: string
           color?: string | null
@@ -276,7 +276,7 @@ export const SIZE_CONFIGS: Record<ProductCategoryName, string[]> = {
 // 選項常數
 // ==========================================
 
-export const ORDER_TYPES = ['進貨', '預購', '批發'] as const
+export const ORDER_TYPES = ['進貨'] as const
 export const CHANNELS = ['實體', '網路'] as const
 export const SHIPPING_METHODS = ['現場', '店到店', '宅配'] as const
 export const PAYMENT_METHODS = ['信用卡', 'Line Pay', 'Apple Pay', 'ATM 轉帳', '現金'] as const
